@@ -9,13 +9,8 @@
     <title>PRASAN INNOVATIVE</title>
 
     <!-- Favicon -->
-    <link
-      rel="shortcut icon"
-      href="/assets/img/nav logo.jpg"
-      type="image/x-icon"
-    />
+    <link rel="shortcut icon" href="/assets/img/nav logo.jpg" type="image/x-icon" />
 
-    
     <!-- Bootstrap CSS -->
     <link href="assets/css/vendor/bootstrap.min.css" rel="stylesheet" />
     <!-- Font-Awesome CSS -->
@@ -27,6 +22,7 @@
     <link href="assets/css/plugins.css" rel="stylesheet" />
     <!--=== Main Style CSS ===-->
     <link href="assets/css/style.css" rel="stylesheet" />
+    <link href="assets/css/navbar-custom.css" rel="stylesheet" />
 
     <!-- Modernizer JS -->
     <script src="assets/js/vendor/modernizr-3.6.0.min.js"></script>
@@ -40,128 +36,71 @@
   <body>
     <!-- header area start -->
     <header>
-      <!-- start header top -->
-      <div
-        class="header-top black-soft pl-35 pr-35 pl-sm-0 pr-sm-0 pl-lg-0 pr-lg-0 pl-xl-0 pr-xl-0"
-      >
+      <div class="header-menu-area sticker">
         <div class="container-fluid">
-          <div class="row">
-            <!-- <div class="col-lg-6 col-md-7">
-              <div class="header-call-action text-md-start text-center">
-                <ul>
-                  <li><i class="fa fa-mobile"></i>+91 96552 26662</li>
-                  <li>
-                    <i class="fa fa-envelope-open-o"></i>Email us:
-                    <a href="#">hello@prasaninnovative.com</a>
-                  </li>
-                </ul>
+          <div class="row align-items-center">
+            <!-- Logo -->
+            <div class="col-lg-3 col-6">
+              <div class="brand-logo">
+                <a href="index.html"><img src="/assets/img/brand1logo.png" alt="logo" /></a>
               </div>
-            </div> -->
-            <!-- <div class="col-lg-6 col-md-5">
-              <div class="header-top-right text-md-end text-center">
+            </div>
+
+            <!-- Desktop Menu -->
+            <div class="col-lg-6 d-none d-lg-block">
+              <div class="main-menu d-flex justify-content-center">
+                <nav>
+                  <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about-us.html">About Us</a></li>
+                    <li><a href="shop-list-full.html">Our Products</a></li>
+                    <li class="menu-item-has-children">
+                      <a href="Customization.html">Customization</a>
+                      <ul class="sub-menu">
+                        <li><a href="printing_type.html">Printing Types</a></li>
+                        <li><a href="fabric_types.html">Fabric Types</a></li>
+                        <li><a href="embroidery_type.html">Embroidery Type</a></li>
+                        <li><a href="brand_customization.html">Brand Customization</a></li>
+                        <li><a href="fabric_wash.html">Fabric Wash</a></li>
+                      </ul>
+                    </li>
+                    <li><a href="contact-us.html">Contact Us</a></li>
+                  </ul>
+                </nav>
+              </div>
+            </div>
+
+            <!-- Mobile Hamburger + Menu (same parent!) -->
+            <div class="col-6 d-block d-lg-none mobile-container">
+              <input type="checkbox" id="menu-toggle" />
+              <label for="menu-toggle" class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+              </label>
+              <nav class="mobile-menu">
                 <ul>
-                  <li
-                    class="currency-btn list-inline-item position-relative ml-30"
-                  >
-                    <a href="#">USD $ <i class="fa fa-angle-down"></i></a>
-                    <ul class="currency-list position-absolute">
-                      <li><a class="active" href="#">USD $</a></li>
-                      <li><a href="#">EUR €</a></li>
+                  <li><a href="index.html">Home</a></li>
+                  <li><a href="about-us.html">About Us</a></li>
+                  <li><a href="shop-list-full.html">Our Products</a></li>
+                  <li class="menu-item-has-children">
+                    <a>Customization</a>
+                    <ul class="sub-menu">
+                      <li><a href="Customization.html">Customization</a></li>
+                      <li><a href="printing_type.html">Printing Types</a></li>
+                      <li><a href="fabric_types.html">Fabric Types</a></li>
+                      <li><a href="embroidery_type.html">Embroidery Type</a></li>
+                      <li><a href="brand_customization.html">Brand Customization</a></li>
+                      <li><a href="fabric_wash.html">Fabric Wash</a></li>
                     </ul>
                   </li>
-                  <li
-                    class="language-btn list-inline-item position-relative ml-30"
-                  >
-                    <a href="#"
-                      ><img src="assets/img/icons/en.png" alt="" /> English
-                      <i class="fa fa-angle-down"></i
-                    ></a>
-                    <ul class="language-list position-absolute">
-                      <li>
-                        <a class="active" href="#"
-                          ><img
-                            src="assets/img/icons/en.png"
-                            alt=""
-                          />English</a
-                        >
-                      </li>
-                      <li>
-                        <a href="#"
-                          ><img
-                            src="assets/img/icons/ge.png"
-                            alt=""
-                          />Germany</a
-                        >
-                      </li>
-                    </ul>
-                  </li>
-                  <li
-                    class="account-btn list-inline-item position-relative ml-30"
-                  >
-                    <a href="#">My Account<i class="fa fa-angle-down"></i></a>
-                    <ul class="account-list position-absolute">
-                      <li><a class="active" href="#">My Account</a></li>
-                      <li><a href="#">Login</a></li>
-                      <li><a href="#">Register</a></li>
-                    </ul>
-                  </li>
+                  <li><a href="contact-us.html">Contact Us</a></li>
                 </ul>
-              </div> -->
+              </nav>
             </div>
           </div>
         </div>
       </div>
-      <!-- end header top -->
-
-      <!-- start header menu -->
-      <div class="header-menu-area sticker">
-  <div class="container-fluid">
-    <div class="row align-items-center">
-
-      <!-- Logo -->
-      <div class="col-lg-3 col-6">
-        <div class="brand-logo">
-          <a href="index.html"><img src="/assets/img/brand1logo.png" alt="logo" /></a>
-        </div>
-      </div>
-
-      <!-- Desktop Menu -->
-      <div class="col-lg-6 d-none d-lg-block">
-        <div class="main-menu d-flex justify-content-center">
-          <nav>
-            <ul>
-              <li><a href="index.html">Home</a></li>
-              <li><a href="about-us.html">About Us</a></li>
-              <li><a href="shop-list-full.html">Our Products</a></li>
-              <li><a href="Customization.html">Customization</a></li>
-              <li><a href="contact-us.html">Contact Us</a></li>
-            </ul>
-          </nav>
-        </div>
-      </div>
-
-      <!-- Mobile Hamburger + Menu (same parent!) -->
-      <div class="col-6 d-block d-lg-none mobile-container">
-        <input type="checkbox" id="menu-toggle" />
-        <label for="menu-toggle" class="hamburger">
-          <span></span>
-          <span></span>
-          <span></span>
-        </label>
-        <nav class="mobile-menu">
-          <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about-us.html">About Us</a></li>
-            <li><a href="shop-list-full.html">Our Products</a></li>
-            <li><a href="Customization.html">Customization</a></li>
-            <li><a href="contact-us.html">Contact Us</a></li>
-          </ul>
-        </nav>
-      </div>
-
-    </div>
-  </div>
-</div>
 
       <!-- end header menu -->
 
@@ -188,8 +127,7 @@
       <div class="hero-slider-active hero__1 slick-arrow-style">
         <div
           class="single-slider d-flex align-items-center"
-          style="background-image: url(assets/img/banner/1.jpg)"
-        >
+          style="background-image: url(assets/img/banner/1.jpg)">
           <div class="container-fluid">
             <div class="row">
               <div class="col-12">
@@ -208,17 +146,14 @@
         </div>
         <div
           class="single-slider d-flex align-items-center"
-          style="background-image: url(assets/img/banner/2.jpg)"
-        >
+          style="background-image: url(assets/img/banner/2.jpg)">
           <div class="container-fluid">
             <div class="row">
               <div class="col-12">
                 <div class="slider-text slider-style-1 text-center">
                   <h4>Premium Quality Apparel</h4>
                   <h1>Crafted for <span>Durability & Design</span></h1>
-                  <p>
-                    Discover our collection of polos, hoodies, joggers, and sportswear made in Tirupur.
-                  </p>
+                  <p>Discover our collection of polos, hoodies, joggers, and sportswear made in Tirupur.</p>
                   <a class="home-btn" href="shop-list-full.html">View Collection</a>
                 </div>
               </div>
@@ -243,9 +178,9 @@
                 <div class="feature__des">
                   <div class="feature__content">
                     <h3>Custom Uniforms</h3>
-                    <a style="text-align: center; display: block;">
-  Smart, stylish uniforms for schools, colleges & corporates.
-</a>
+                    <a style="text-align: center; display: block">
+                      Smart, stylish uniforms for schools, colleges & corporates.
+                    </a>
                   </div>
                 </div>
               </div>
@@ -264,11 +199,10 @@
               <div class="feature__des">
                 <div class="feature__content">
                   <h3>Premium Apparel</h3>
-                  
-                    <a style="text-align: center; display: block;">
-  Smart, stylish uniforms for schools, colleges & corporates.
-</a>
 
+                  <a style="text-align: center; display: block">
+                    Smart, stylish uniforms for schools, colleges & corporates.
+                  </a>
                 </div>
               </div>
               <div class="text__left">
@@ -286,9 +220,9 @@
               <div class="feature__des">
                 <div class="feature__content">
                   <h3>Printing & Embroidery</h3>
-                    <a style="text-align: center; display: block;">
-  DTF, DTG, puff print & chenille embroidery services.
-</a>
+                  <a style="text-align: center; display: block">
+                    DTF, DTG, puff print & chenille embroidery services.
+                  </a>
                 </div>
               </div>
               <div class="text__left">
@@ -305,69 +239,86 @@
 
     <!-- product main wrapper start -->
     <div class="page-main-wrapper pt-100 pb-53 pt-sm-55 pb-sm-5">
-        <div class="container"><div class="section__title text-center mb-45">
-              <h2>Our <span>Products</span></h2>
-              <p>
-                Discover a wide collection of custom-made apparel designed for comfort, quality, and style. From uniforms to fashion wear, every product reflects our commitment to craftsmanship and innovation.
-              </p>
+      <div class="container">
+        <div class="section__title text-center mb-45">
+          <h2>Our <span>Products</span></h2>
+          <p>
+            Discover a wide collection of custom-made apparel designed for comfort, quality, and style. From
+            uniforms to fashion wear, every product reflects our commitment to craftsmanship and innovation.
+          </p>
+        </div>
+        <div class="row">
+          <div class="row">
+            <!-- 1 -->
+            <div class="col-lg-3 col-md-4 col-sm-6 mb-30">
+              <div class="product__item">
+                <img
+                  src="assets/img/Product Page/basic round neck.png"
+                  alt="Regular T-Shirts"
+                  class="img-fluid mb-3" />
+                <h4>Regular T-Shirts</h4>
+                <h6>Custom Apparel</h6>
+                <p>
+                  Comfortable and breathable cotton t-shirts designed for everyday wear. Perfect for casual,
+                  team, or promotional use with long-lasting quality. Soft texture ensures a smooth feel and
+                  neat appearance. Ideal for branding, uniforms, or casual fashion collections.
+                </p>
+              </div>
             </div>
-            <div class="row">
-     <div class="row">
-        
-  <!-- 1 -->
-  <div class="col-lg-3 col-md-4 col-sm-6 mb-30">
-    <div class="product__item">
-      <img src="assets/img/Product Page/1.jpg" alt="Regular T-Shirts" class="img-fluid mb-3">
-      <h4>Regular T-Shirts</h4>
-      <h6>Custom Apparel</h6>
-      <p>Comfortable and breathable cotton t-shirts designed for everyday wear.
-      Perfect for casual, team, or promotional use with long-lasting quality.
-      Soft texture ensures a smooth feel and neat appearance.
-      Ideal for branding, uniforms, or casual fashion collections.</p>
-    </div>
-  </div>
 
-  <!-- 2 -->
-  <div class="col-lg-3 col-md-4 col-sm-6 mb-30">
-    <div class="product__item">
-      <img src="assets/img/Product Page/2.jpg" alt="Oversize T-Shirts" class="img-fluid mb-3">
-      <h4>Oversize T-Shirts</h4>
-      <h6>Casual Wear</h6>
-      <p>Relaxed oversized t-shirts made for comfort and streetwear style.
-      Crafted from soft, durable fabric for a trendy oversized look.
-      Ideal for casual outings, brand merchandise, and youth fashion.
-      Perfect blend of comfort, quality, and modern appeal.</p>
-    </div>
-  </div>
+            <!-- 2 -->
+            <div class="col-lg-3 col-md-4 col-sm-6 mb-30">
+              <div class="product__item">
+                <img
+                  src="assets/img/Product Page/oversize tshirt.png"
+                  alt="Oversize T-Shirts"
+                  class="img-fluid mb-3" />
+                <h4>Oversize T-Shirts</h4>
+                <h6>Casual Wear</h6>
+                <p>
+                  Relaxed oversized t-shirts made for comfort and streetwear style. Crafted from soft, durable
+                  fabric for a trendy oversized look. Ideal for casual outings, brand merchandise, and youth
+                  fashion. Perfect blend of comfort, quality, and modern appeal.
+                </p>
+              </div>
+            </div>
 
-  <!-- 3 -->
-  <div class="col-lg-3 col-md-4 col-sm-6 mb-30">
-    <div class="product__item">
-      <img src="assets/img/Product Page/3.jpg" alt="Polo T-Shirts" class="img-fluid mb-3">
-      <h4>Polo T-Shirts</h4>
-      <h6>Corporate & Custom Wear</h6>
-      <p>Classic polo shirts combining style, structure, and durability.
-      Made from high-quality fabric that stays crisp and breathable.
-      Perfect for team uniforms, corporate wear, and daily use.
-      Designed to project professionalism and comfort effortlessly.</p>
-    </div>
-  </div>
+            <!-- 3 -->
+            <div class="col-lg-3 col-md-4 col-sm-6 mb-30">
+              <div class="product__item">
+                <img
+                  src="assets/img/Product Page/polo tshirt.png"
+                  alt="Polo T-Shirts"
+                  class="img-fluid mb-3" />
+                <h4>Polo T-Shirts</h4>
+                <h6>Corporate & Custom Wear</h6>
+                <p>
+                  Classic polo shirts combining style, structure, and durability. Made from high-quality
+                  fabric that stays crisp and breathable. Perfect for team uniforms, corporate wear, and daily
+                  use. Designed to project professionalism and comfort effortlessly.
+                </p>
+              </div>
+            </div>
 
-  <!-- 4 -->
-  <div class="col-lg-3 col-md-4 col-sm-6 mb-30">
-    <div class="product__item">
-      <img src="assets/img/Product Page/4.jpg" alt="Oversize Polo" class="img-fluid mb-3">
-      <h4>Oversize Polo</h4>
-      <h6>Fashion & Lifestyle Wear</h6>
-      <p>A bold and comfortable polo with a modern oversized fit.
-      Soft material ensures freedom of movement and relaxed style.
-      Perfect for brand fashion lines and casual occasions.
-      Combines trend, comfort, and high-quality craftsmanship.</p>
-    </div>
-  </div>
+            <!-- 4 -->
+            <div class="col-lg-3 col-md-4 col-sm-6 mb-30">
+              <div class="product__item">
+                <img
+                  src="assets/img/Product Page/oversize polo tshirt.png"
+                  alt="Oversize Polo"
+                  class="img-fluid mb-3" />
+                <h4>Oversize Polo</h4>
+                <h6>Fashion & Lifestyle Wear</h6>
+                <p>
+                  A bold and comfortable polo with a modern oversized fit. Soft material ensures freedom of
+                  movement and relaxed style. Perfect for brand fashion lines and casual occasions. Combines
+                  trend, comfort, and high-quality craftsmanship.
+                </p>
+              </div>
+            </div>
 
-  <!-- 5 -->
-  <!-- <div class="col-lg-3 col-md-4 col-sm-6 mb-30">
+            <!-- 5 -->
+            <!-- <div class="col-lg-3 col-md-4 col-sm-6 mb-30">
     <div class="product__item">
       <img src="assets/img/Product Page/5.jpg" alt="V-Neck Polo" class="img-fluid mb-3">
       <h4>V-Neck Polo</h4>
@@ -379,60 +330,70 @@
     </div>
   </div> -->
 
-  <!-- 6 -->
-  <div class="col-lg-3 col-md-4 col-sm-6 mb-30">
-    <div class="product__item">
-      <img src="assets/img/Product Page/6.jpg" alt="Crop Top" class="img-fluid mb-3">
-      <h4>Crop Top</h4>
-      <h6>Women’s Fashion</h6>
-      <p>Trendy crop top designed to suit every casual and chic style.
-      Crafted with soft, flexible fabric for a flattering fit.
-      Lightweight and comfortable for daily wear or fashion events.
-      Ideal for young, modern, and confident women.</p>
-    </div>
-  </div>
+            <!-- 6 -->
+            <div class="col-lg-3 col-md-4 col-sm-6 mb-30">
+              <div class="product__item">
+                <img src="assets/img/Product Page/croptop.png" alt="Crop Top" class="img-fluid mb-3" />
+                <h4>Crop Top</h4>
+                <h6>Women’s Fashion</h6>
+                <p>
+                  Trendy crop top designed to suit every casual and chic style. Crafted with soft, flexible
+                  fabric for a flattering fit. Lightweight and comfortable for daily wear or fashion events.
+                  Ideal for young, modern, and confident women.
+                </p>
+              </div>
+            </div>
 
-  <!-- 7 -->
-  <div class="col-lg-3 col-md-4 col-sm-6 mb-30">
-    <div class="product__item">
-      <img src="assets/img/Product Page/7.jpg" alt="Sleeveless Crop Top" class="img-fluid mb-3">
-      <h4>Sleeveless Crop Top</h4>
-      <h6>Women’s Activewear</h6>
-      <p>Breathable and flexible design perfect for active lifestyles.
-      Soft, stretchable fabric supports freedom of movement.
-      Ideal for fitness sessions, dance, or casual wear.
-      Comfort and confidence combined in one stylish piece.</p>
-    </div>
-  </div>
+            <!-- 7 -->
+            <div class="col-lg-3 col-md-4 col-sm-6 mb-30">
+              <div class="product__item">
+                <img
+                  src="assets/img/Product Page/sleeveless croptop.png"
+                  alt="Sleeveless Crop Top"
+                  class="img-fluid mb-3" />
+                <h4>Sleeveless Crop Top</h4>
+                <h6>Women’s Activewear</h6>
+                <p>
+                  Breathable and flexible design perfect for active lifestyles. Soft, stretchable fabric
+                  supports freedom of movement. Ideal for fitness sessions, dance, or casual wear. Comfort and
+                  confidence combined in one stylish piece.
+                </p>
+              </div>
+            </div>
 
-  <!-- 8 -->
-  <div class="col-lg-3 col-md-4 col-sm-6 mb-30">
-    <div class="product__item">
-      <img src="assets/img/Product Page/15.jpg" alt="School Uniform" class="img-fluid mb-3">
-      <h4>School Uniform</h4>
-      <h6>Educational Uniforms</h6>
-      <p>Smart, durable uniforms tailored for comfort and daily wear.
-      Made with soft yet strong fabric for long-lasting use.
-      Ensures neat appearance and flexibility for active students.
-      Symbol of discipline, quality, and everyday confidence.</p>
+            <!-- 8 -->
+            <div class="col-lg-3 col-md-4 col-sm-6 mb-30">
+              <div class="product__item">
+                <img
+                  src="assets/img/Product Page/school uniform.png"
+                  alt="School Uniform"
+                  class="img-fluid mb-3" />
+                <h4>School Uniform</h4>
+                <h6>Educational Uniforms</h6>
+                <p>
+                  Smart, durable uniforms tailored for comfort and daily wear. Made with soft yet strong
+                  fabric for long-lasting use. Ensures neat appearance and flexibility for active students.
+                  Symbol of discipline, quality, and everyday confidence.
+                </p>
+              </div>
+            </div>
+            <!-- 9 -->
+            <div class="col-lg-3 col-md-4 col-sm-6 mb-30">
+              <div class="product__item">
+                <img src="assets/img/Product Page/hoodie.png" alt="Hoodies" class="img-fluid mb-3" />
+                <h4>Hoodies</h4>
+                <h6>Sweatshirts & Hoodies</h6>
+                <p>
+                  Classic hoodies built for warmth, style, and versatility. Features soft inner lining and
+                  adjustable drawstrings. Ideal for teams, corporates, and lifestyle fashion brands. Comfort
+                  meets modern streetwear appeal.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
-  </div>
-<!-- 9 -->
-  <div class="col-lg-3 col-md-4 col-sm-6 mb-30">
-    <div class="product__item">
-      <img src="assets/img/Product Page/9.jpg" alt="Hoodies" class="img-fluid mb-3">
-      <h4>Hoodies</h4>
-      <h6>Sweatshirts & Hoodies</h6>
-      <p>Classic hoodies built for warmth, style, and versatility.
-      Features soft inner lining and adjustable drawstrings.
-      Ideal for teams, corporates, and lifestyle fashion brands.
-      Comfort meets modern streetwear appeal.</p>
-  </div>
-  </div>
-</div>
-  </div>
-  </div>
-</div>
     <!-- product main wrapper end -->
 
     <!-- hot deals wrapper start -->
@@ -443,7 +404,8 @@
             <div class="section__title text-center mb-45">
               <h2 class="white">hot <span>deals</span></h2>
               <p class="white">
-                Explore exclusive discounts on our premium apparel. From polos to hoodies and uniforms — get quality, comfort, and style at unbeatable prices.
+                Explore exclusive discounts on our premium apparel. From polos to hoodies and uniforms — get
+                quality, comfort, and style at unbeatable prices.
               </p>
             </div>
           </div>
@@ -457,16 +419,8 @@
                   <div class="product__item">
                     <div class="product__thumb">
                       <a class="img-overlay" href="product-details.html">
-                        <img
-                          class="pri-img"
-                          src="/assets/img/Untitled design/1.jpg"
-                          alt=""
-                        />
-                        <img
-                          class="sec-img"
-                          src="/assets/img/Untitled design/1.jpg"
-                          alt=""
-                        />
+                        <img class="pri-img" src="/assets/img/Untitled design/1.jpg" alt="" />
+                        <img class="sec-img" src="/assets/img/Untitled design/1.jpg" alt="" />
                       </a>
                     </div>
                     <div class="discount-text">
@@ -492,15 +446,11 @@
                       </div>
                     </div>
                     <p class="mb-30">
-                      Crafted from soft, durable fabric with a perfect fit for everyday wear. Ideal for brands, corporates, and events.
+                      Crafted from soft, durable fabric with a perfect fit for everyday wear. Ideal for
+                      brands, corporates, and events.
                     </p>
-                    <a href="#" class="add_btn"
-                      ><i class="pe-7s-cart"></i> View Products</a
-                    >
-                    <div
-                      class="product-countdown"
-                      data-countdown="2025/11/10"
-                    ></div>
+                    <a href="#" class="add_btn"><i class="pe-7s-cart"></i> View Products</a>
+                    <div class="product-countdown" data-countdown="2025/11/10"></div>
                   </div>
                 </div>
               </div>
@@ -510,16 +460,8 @@
                   <div class="product__item">
                     <div class="product__thumb">
                       <a class="img-overlay" href="product-details.html">
-                        <img
-                          class="pri-img"
-                          src="/assets/img/Untitled design/2.jpg"
-                          alt=""
-                        />
-                        <img
-                          class="sec-img"
-                          src="/assets/img/Untitled design/2.jpg"
-                          alt=""
-                        />
+                        <img class="pri-img" src="/assets/img/Untitled design/2.jpg" alt="" />
+                        <img class="sec-img" src="/assets/img/Untitled design/2.jpg" alt="" />
                       </a>
                     </div>
                     <div class="discount-text">
@@ -545,15 +487,11 @@
                       </div>
                     </div>
                     <p class="mb-30">
-                      Stay cozy and stylish with our premium cotton hoodie. Perfect for teams, corporates, or casual wear — comfort meets class.
+                      Stay cozy and stylish with our premium cotton hoodie. Perfect for teams, corporates, or
+                      casual wear — comfort meets class.
                     </p>
-                    <a href="#" class="add_btn"
-                      ><i class="pe-7s-cart"></i> View Products</a
-                    >
-                    <div
-                      class="product-countdown"
-                      data-countdown="2025/11/10"
-                    ></div>
+                    <a href="#" class="add_btn"><i class="pe-7s-cart"></i> View Products</a>
+                    <div class="product-countdown" data-countdown="2025/11/10"></div>
                   </div>
                 </div>
               </div>
@@ -579,8 +517,8 @@
             </div>
           </div>
         </div> -->
-        <!-- section title end -->
-        <!-- <div class="row">
+    <!-- section title end -->
+    <!-- <div class="row">
           <div class="col-12">
             <div class="product-tab d-flex justify-content-center mb-45">
               <ul class="nav d-flex justify-content-center">
@@ -655,10 +593,10 @@
                         </div>
                       </div>
                     </div> -->
-                    <!-- product single item end -->
-                  <!-- </div> -->
-                  <!-- product single column end -->
-                  <!-- <div class="col">
+    <!-- product single item end -->
+    <!-- </div> -->
+    <!-- product single column end -->
+    <!-- <div class="col">
                     <div class="product__item mb-50">
                       <div class="product__thumb mb-20">
                         <a class="img-overlay" href="product-details.html">
@@ -714,10 +652,10 @@
                         </div>
                       </div>
                     </div> -->
-                    <!-- product single item end -->
-                  <!-- </div> -->
-                  <!-- product single column end -->
-                  <!-- <div class="col">
+    <!-- product single item end -->
+    <!-- </div> -->
+    <!-- product single column end -->
+    <!-- <div class="col">
                     <div class="product__item mb-50">
                       <div class="product__thumb mb-20">
                         <a class="img-overlay" href="product-details.html">
@@ -773,10 +711,10 @@
                         </div>
                       </div>
                     </div> -->
-                    <!-- product single item end -->
-                  <!-- </div> -->
-                  <!-- product single column end -->
-                  <!-- <div class="col">
+    <!-- product single item end -->
+    <!-- </div> -->
+    <!-- product single column end -->
+    <!-- <div class="col">
                     <div class="product__item mb-50">
                       <div class="product__thumb mb-20">
                         <a class="img-overlay" href="product-details.html">
@@ -832,10 +770,10 @@
                         </div>
                       </div>
                     </div> -->
-                    <!-- product single item end -->
-                  <!-- </div> -->
-                  <!-- product single column end -->
-                  <!-- <div class="col">
+    <!-- product single item end -->
+    <!-- </div> -->
+    <!-- product single column end -->
+    <!-- <div class="col">
                     <div class="product__item mb-50">
                       <div class="product__thumb mb-20">
                         <a class="img-overlay" href="product-details.html">
@@ -891,10 +829,10 @@
                         </div>
                       </div>
                     </div> -->
-                    <!-- product single item end -->
-                  <!-- </div> -->
-                  <!-- product single column end -->
-                <!-- </div>
+    <!-- product single item end -->
+    <!-- </div> -->
+    <!-- product single column end -->
+    <!-- </div>
               </div>
               <div class="tab-pane fade" id="tab_two">
                 <div class="product-carousel-active2 row slick-arrow-style2">
@@ -951,10 +889,10 @@
                         </div>
                       </div>
                     </div> -->
-                    <!-- product single item end -->
-                  <!-- </div> -->
-                  <!-- product single column end -->
-                  <!-- <div class="col">
+    <!-- product single item end -->
+    <!-- </div> -->
+    <!-- product single column end -->
+    <!-- <div class="col">
                     <div class="product__item mb-50">
                       <div class="product__thumb mb-20">
                         <a class="img-overlay" href="product-details.html">
@@ -1010,10 +948,10 @@
                         </div>
                       </div>
                     </div> -->
-                    <!-- product single item end -->
-                  <!-- </div> -->
-                  <!-- product single column end -->
-                  <!-- <div class="col">
+    <!-- product single item end -->
+    <!-- </div> -->
+    <!-- product single column end -->
+    <!-- <div class="col">
                     <div class="product__item mb-50">
                       <div class="product__thumb mb-20">
                         <a class="img-overlay" href="product-details.html">
@@ -1069,82 +1007,23 @@
                         </div>
                       </div>
                     </div> -->
-                    <!-- product single item end -->
-                  <!-- </div> -->
-                  <!-- product single column end -->
-                  <!-- <div class="col">
+    <!-- product single item end -->
+    <!-- </div> -->
+    <!-- product single column end -->
+    <!-- <div class="col">
                     <div class="product__item mb-50">
                       <div class="product__thumb mb-20">
                         <a class="img-overlay" href="product-details.html">
                           <img
                             class="pri-img"
-                            src="assets/img/product/product-8.jpg"
-                            alt=""
-                          />
-                          <img
-                            class="sec-img"
                             src="assets/img/product/product-9.jpg"
                             alt=""
                           />
-                        </a>
-                        <div class="action_link">
-                          <a title="Add to Cart" href="#"
-                            ><i class="pe-7s-cart"></i
-                          ></a>
-                          <a title="Add to Wishlist" href="#"
-                            ><i class="pe-7s-like"></i
-                          ></a>
-                          <a
-                            title="Quick View"
-                            href="#"
-                            data-bs-target="#quick_view"
-                            data-bs-toggle="modal"
-                            ><i class="pe-7s-look"></i
-                          ></a>
-                          <a title="Details" href="#"
-                            ><i class="pe-7s-copy-file"></i
-                          ></a>
-                        </div>
-                      </div>
-                      <div class="product__content">
-                        <h6>
-                          <a href="product-details.html">Berzerker Snowboard</a>
-                        </h6>
-                        <p><a href="product-details.html">Studio Design</a></p>
-                        <div class="product__price__Ratings">
-                          <div class="price__box">
-                            <span class="regular-price"
-                              ><span class="special-price">£50.00</span></span
-                            >
-                            <span class="old-price"><del>£60.00</del></span>
-                          </div>
-                          <div class="ratings">
-                            <span class="good"><i class="fa fa-star"></i></span>
-                            <span class="good"><i class="fa fa-star"></i></span>
-                            <span class="good"><i class="fa fa-star"></i></span>
-                            <span class="good"><i class="fa fa-star"></i></span>
-                            <span class="good"><i class="fa fa-star"></i></span>
-                          </div>
-                        </div>
-                      </div>
-                    </div> -->
-                    <!-- product single item end -->
-                  <!-- </div> -->
-                  <!-- product single column end -->
-                  <!-- <div class="col">
-                    <div class="product__item mb-50">
-                      <div class="product__thumb mb-20">
-                        <a class="img-overlay" href="product-details.html">
                           <img
-                            class="pri-img"
+                            class="sec-img"
                             src="assets/img/product/product-10.jpg"
                             alt=""
                           />
-                          <img
-                            class="sec-img"
-                            src="assets/img/product/product-11.jpg"
-                            alt=""
-                          />
                         </a>
                         <div class="action_link">
                           <a title="Add to Cart" href="#"
@@ -1187,10 +1066,10 @@
                         </div>
                       </div>
                     </div> -->
-                    <!-- product single item end -->
-                  <!-- </div> -->
-                  <!-- product single column end -->
-                <!-- </div>
+    <!-- product single item end -->
+    <!-- </div> -->
+    <!-- product single column end -->
+    <!-- </div>
               </div>
               <div class="tab-pane fade" id="tab_three">
                 <div class="product-carousel-active2 row slick-arrow-style2">
@@ -1307,9 +1186,9 @@
                       </div>
                     </div>
                     product single item end -->
-                  <!-- </div> -->
-                  <!-- product single column end -->
-                  <!-- <div class="col">
+    <!-- </div> -->
+    <!-- product single column end -->
+    <!-- <div class="col">
                     <div class="product__item mb-50">
                       <div class="product__thumb mb-20">
                         <a class="img-overlay" href="product-details.html">
@@ -1364,24 +1243,24 @@
                           </div>
                         </div>
                       </div>
-                    </div> -->
-                    <!-- product single item end -->
-                  <!-- </div> -->
-                  <!-- product single column end -->
-                  <!-- <div class="col">
+                    </div>
+                    product single item end -->
+    <!-- </div> -->
+    <!-- product single column end -->
+    <!-- <div class="col">
                     <div class="product__item mb-50">
                       <div class="product__thumb mb-20">
                         <a class="img-overlay" href="product-details.html">
                           <img
                             class="pri-img"
+                            src="assets/img/product/product-10.jpg"
+                            alt=""
+                          />
+                          <img
+                            class="sec-img"
                             src="assets/img/product/product-11.jpg"
                             alt=""
                           />
-                          <img
-                            class="sec-img"
-                            src="assets/img/product/product-2.jpg"
-                            alt=""
-                          />
                         </a>
                         <div class="action_link">
                           <a title="Add to Cart" href="#"
@@ -1423,84 +1302,23 @@
                           </div>
                         </div>
                       </div>
-                    </div> -->
-                    <!-- product single item end -->
-                  <!-- </div> -->
-                  <!-- product single column end -->
-                  <!-- <div class="col">
-                    <div class="product__item mb-50">
-                      <div class="product__thumb mb-20">
-                        <a class="img-overlay" href="product-details.html">
-                          <img
-                            class="pri-img"
-                            src="assets/img/product/product-6.jpg"
-                            alt=""
-                          />
-                          <img
-                            class="sec-img"
-                            src="assets/img/product/product-9.jpg"
-                            alt=""
-                          />
-                        </a>
-                        <div class="action_link">
-                          <a title="Add to Cart" href="#"
-                            ><i class="pe-7s-cart"></i
-                          ></a>
-                          <a title="Add to Wishlist" href="#"
-                            ><i class="pe-7s-like"></i
-                          ></a>
-                          <a
-                            title="Quick View"
-                            href="#"
-                            data-bs-target="#quick_view"
-                            data-bs-toggle="modal"
-                            ><i class="pe-7s-look"></i
-                          ></a>
-                          <a title="Details" href="#"
-                            ><i class="pe-7s-copy-file"></i
-                          ></a>
-                        </div>
-                      </div>
-                      <div class="product__content">
-                        <h6>
-                          <a href="product-details.html">Berzerker Snowboard</a>
-                        </h6>
-                        <p><a href="product-details.html">Studio Design</a></p>
-                        <div class="product__price__Ratings">
-                          <div class="price__box">
-                            <span class="regular-price"
-                              ><span class="special-price">£50.00</span></span
-                            >
-                            <span class="old-price"><del>£60.00</del></span>
-                          </div>
-                          <div class="ratings">
-                            <span class="good"><i class="fa fa-star"></i></span>
-                            <span class="good"><i class="fa fa-star"></i></span>
-                            <span class="good"><i class="fa fa-star"></i></span>
-                            <span class="good"><i class="fa fa-star"></i></span>
-                            <span class="good"><i class="fa fa-star"></i></span>
-                          </div>
-                        </div>
-                      </div>
-                    </div> -->
-                    <!-- product single item end -->
-                  <!-- </div> -->
-                  <!-- product single column end -->
-                <!-- </div>
+                    </div>
+                    product single item end -->
+    <!-- </div> -->
+    <!-- product single column end -->
+    <!-- </div>
               </div>
             </div>
           </div>
         </div>
       </div>
-    </div> --> 
+    </div> -->
     <!-- our product area end -->
 
     <!-- testimonial area start -->
-     <br>
-     <br><br><br>
-    <div
-      class="section-wrapper testimonial-wrapper pt-98 pb-100 pt-sm-55 pb-sm-55"
-    >
+    <br />
+    <br /><br /><br />
+    <div class="section-wrapper testimonial-wrapper pt-98 pb-100 pt-sm-55 pb-sm-55">
       <div class="container">
         <div class="row">
           <div class="col">
@@ -1515,7 +1333,8 @@
                   </div>
                   <div class="testimonial-des">
                     <p class="white">
-                      We ordered uniforms for our staff — the fabric quality and stitching are outstanding. Prasan Innovative truly delivers what they promise.
+                      We ordered uniforms for our staff — the fabric quality and stitching are outstanding.
+                      Prasan Innovative truly delivers what they promise.
                     </p>
                   </div>
                   <div class="client-namepost">
@@ -1534,7 +1353,8 @@
                   </div>
                   <div class="testimonial-des">
                     <p class="white">
-                      Our custom hoodies came out amazing! The printing was vibrant and long-lasting. Highly recommend their service.
+                      Our custom hoodies came out amazing! The printing was vibrant and long-lasting. Highly
+                      recommend their service.
                     </p>
                   </div>
                   <div class="client-namepost">
@@ -1553,7 +1373,8 @@
                   </div>
                   <div class="testimonial-des">
                     <p class="white">
-                      From design to delivery, everything was smooth. Great support and timely delivery of our school uniforms.
+                      From design to delivery, everything was smooth. Great support and timely delivery of our
+                      school uniforms.
                     </p>
                   </div>
                   <div class="client-namepost">
@@ -1606,8 +1427,8 @@
                   </div>
                 </div>
               </div> -->
-              <!-- single blog item end -->
-              <!-- <div class="blog-item-content mb-30">
+    <!-- single blog item end -->
+    <!-- <div class="blog-item-content mb-30">
                 <div class="blog-img-holder">
                   <a href="blog-details.html"
                     ><img src="assets/img/blog/blog-2.jpg" alt=""
@@ -1629,8 +1450,8 @@
                   </div>
                 </div>
               </div> -->
-              <!-- single blog item end -->
-            <!-- </div>
+    <!-- single blog item end -->
+    <!-- </div>
           </div>
           <div class="col-lg-4 col-md-4">
             <div class="newsletter-area">
@@ -1651,17 +1472,17 @@
                 </button>
                 <p>*Don’t worry, we won’t spam our customers mailboxes</p>
               </form> -->
-              <!-- mailchimp-alerts Start -->
-              <!-- <div class="mailchimp-alerts">
+    <!-- mailchimp-alerts Start -->
+    <!-- <div class="mailchimp-alerts">
                 <div class="mailchimp-submitting"></div> -->
-                <!-- mailchimp-submitting end -->
-                <!-- <div class="mailchimp-success"></div> -->
-                <!-- mailchimp-success end -->
-                <!-- <div class="mailchimp-error"></div> -->
-                <!-- mailchimp-error end -->
-              <!-- </div> -->
-              <!-- mailchimp-alerts end -->
-            <!-- </div>
+    <!-- mailchimp-submitting end -->
+    <!-- <div class="mailchimp-success"></div> -->
+    <!-- mailchimp-success end -->
+    <!-- <div class="mailchimp-error"></div> -->
+    <!-- mailchimp-error end -->
+    <!-- </div> -->
+    <!-- mailchimp-alerts end -->
+    <!-- </div>
           </div>
         </div>
       </div>
@@ -1670,25 +1491,25 @@
 
     <!-- brand area start -->
     <div class="brand-slider-wrapper">
-  <div class="brand-slider">
-    <div class="single-brand"><img src="/assets/img/brand/1.png" alt="" /></div>
-    <div class="single-brand"><img src="/assets/img/brand/2.png" alt="" /></div>
-    <div class="single-brand"><img src="/assets/img/brand/3.png" alt="" /></div>
-    <div class="single-brand"><img src="/assets/img/brand/4.png" alt="" /></div>
-    <div class="single-brand"><img src="/assets/img/brand/5.png" alt="" /></div>
-    <div class="single-brand"><img src="/assets/img/brand/6.png" alt="" /></div>
-    <div class="single-brand"><img src="/assets/img/brand/7.png" alt="" /></div>
+      <div class="brand-slider">
+        <div class="single-brand"><img src="/assets/img/brand/1.png" alt="" /></div>
+        <div class="single-brand"><img src="/assets/img/brand/2.png" alt="" /></div>
+        <div class="single-brand"><img src="/assets/img/brand/3.png" alt="" /></div>
+        <div class="single-brand"><img src="/assets/img/brand/4.png" alt="" /></div>
+        <div class="single-brand"><img src="/assets/img/brand/5.png" alt="" /></div>
+        <div class="single-brand"><img src="/assets/img/brand/6.png" alt="" /></div>
+        <div class="single-brand"><img src="/assets/img/brand/7.png" alt="" /></div>
 
-    <!-- duplicate for seamless loop -->
-    <div class="single-brand"><img src="/assets/img/brand/1.png" alt="" /></div>
-    <div class="single-brand"><img src="/assets/img/brand/2.png" alt="" /></div>
-    <div class="single-brand"><img src="/assets/img/brand/3.png" alt="" /></div>
-    <div class="single-brand"><img src="/assets/img/brand/4.png" alt="" /></div>
-    <div class="single-brand"><img src="/assets/img/brand/5.png" alt="" /></div>
-    <div class="single-brand"><img src="/assets/img/brand/6.png" alt="" /></div>
-    <div class="single-brand"><img src="/assets/img/brand/7.png" alt="" /></div>
-  </div>
-</div>
+        <!-- duplicate for seamless loop -->
+        <div class="single-brand"><img src="/assets/img/brand/1.png" alt="" /></div>
+        <div class="single-brand"><img src="/assets/img/brand/2.png" alt="" /></div>
+        <div class="single-brand"><img src="/assets/img/brand/3.png" alt="" /></div>
+        <div class="single-brand"><img src="/assets/img/brand/4.png" alt="" /></div>
+        <div class="single-brand"><img src="/assets/img/brand/5.png" alt="" /></div>
+        <div class="single-brand"><img src="/assets/img/brand/6.png" alt="" /></div>
+        <div class="single-brand"><img src="/assets/img/brand/7.png" alt="" /></div>
+      </div>
+    </div>
 
     <!-- brand area end -->
 
@@ -1700,22 +1521,21 @@
             <div class="col-lg-4 col-md-6">
               <div class="footer-widget">
                 <div class="footer-logo mb-20">
-                  <a href="index.html"
-                    ><img src="assets/img/brandlogo.png" alt=""
-                  /></a>
+                  <a href="index.html"><img src="assets/img/brandlogo.png" alt="" /></a>
                 </div>
                 <div class="footer-widget-content">
                   <p>
-                    We are a team of creative designers and skilled manufacturers dedicated to crafting high-quality custom apparel and uniforms. From design to production, we deliver premium-quality garments with innovative printing, embroidery, and ethical manufacturing — building brands that wear confidence.
+                    We are a team of creative designers and skilled manufacturers dedicated to crafting
+                    high-quality custom apparel and uniforms. From design to production, we deliver
+                    premium-quality garments with innovative printing, embroidery, and ethical manufacturing —
+                    building brands that wear confidence.
                   </p>
                   <ul class="location">
                     <!-- <li>
                       <i class="pe-7s-map-marker"></i> Address: 13,samundipuram, Rajiv Nagar 3rd street,
 <br>Tirupur, Tamil Nadu, India - 641603
                     </li> -->
-                    <li>
-                      <i class="pe-7s-mail-open"></i> Email : hello@prasaninnovative.com
-                    </li>
+                    <li><i class="pe-7s-mail-open"></i> Email : hello@prasaninnovative.com</li>
                     <!-- <li><i class="pe-7s-phone"></i> +91 96552 26662</li> -->
                   </ul>
                 </div>
@@ -1733,11 +1553,29 @@
                     <li><a href="index.html">Home</a></li>
                     <li><a href="about-us.html">About Us</a></li>
                     <li><a href="shop-list-full.html">Our Products</a></li>
+                    <li><a href="Customization.html">Customization</a></li>
                     <li><a href="contact-us.html">Contact Us</a></li>
                   </ul>
                 </div>
               </div>
               <!-- end footer single widget -->
+            </div>
+
+            <div class="col-lg-2 col-md-6">
+              <div class="footer-widget">
+                <div class="footer-title mb-30">
+                  <h6>Pages</h6>
+                </div>
+                <div class="footer-widget-content">
+                  <ul>
+                    <li><a href="terms-of-service.html">Terms of Service</a></li>
+                    <li><a href="shipping-policy.html">Shipping Policy</a></li>
+                    <li><a href="return-refund-policy.html">Return & Refund Policy</a></li>
+                    <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                    <li><a href="faq.html">Faq</a></li>
+                  </ul>
+                </div>
+              </div>
             </div>
             <!-- end footer single widget column -->
             <!-- <div class="col-lg-3 col-md-6">
@@ -1766,10 +1604,10 @@
                           <span class="recm-price">$50.00</span>
                         </div>
                       </div> -->
-                      <!-- end single slide item -->
-                    <!-- </div> -->
-                    <!-- end single column-->
-                    <!-- <div class="col">
+            <!-- end single slide item -->
+            <!-- </div> -->
+            <!-- end single column-->
+            <!-- <div class="col">
                       <div class="recommended-item mb-20">
                         <div class="recm-item-thumb">
                           <a href="product-details.hrtml">
@@ -1788,10 +1626,10 @@
                           <span class="recm-price">$60.00</span>
                         </div>
                       </div> -->
-                      <!-- end single slide item -->
-                    <!-- </div> -->
-                    <!-- end single column-->
-                    <!-- <div class="col">
+            <!-- end single slide item -->
+            <!-- </div> -->
+            <!-- end single column-->
+            <!-- <div class="col">
                       <div class="recommended-item mb-20">
                         <div class="recm-item-thumb">
                           <a href="product-details.hrtml">
@@ -1810,10 +1648,10 @@
                           <span class="recm-price">$80.00</span>
                         </div>
                       </div> -->
-                      <!-- end single slide item -->
-                    <!-- </div> -->
-                    <!-- end single column-->
-                    <!-- <div class="col">
+            <!-- end single slide item -->
+            <!-- </div> -->
+            <!-- end single column-->
+            <!-- <div class="col">
                       <div class="recommended-item mb-20">
                         <div class="recm-item-thumb">
                           <a href="product-details.hrtml">
@@ -1832,10 +1670,10 @@
                           <span class="recm-price">$50.00</span>
                         </div>
                       </div> -->
-                      <!-- end single slide item -->
-                    <!-- </div> -->
-                    <!-- end single column-->
-                    <!-- <div class="col">
+            <!-- end single slide item -->
+            <!-- </div> -->
+            <!-- end single column-->
+            <!-- <div class="col">
                       <div class="recommended-item mb-20">
                         <div class="recm-item-thumb">
                           <a href="product-details.hrtml">
@@ -1854,10 +1692,10 @@
                           <span class="recm-price">$60.00</span>
                         </div>
                       </div> -->
-                      <!-- end single slide item -->
-                    <!-- </div> -->
-                    <!-- end single column-->
-                    <!-- <div class="col">
+            <!-- end single slide item -->
+            <!-- </div> -->
+            <!-- end single column-->
+            <!-- <div class="col">
                       <div class="recommended-item mb-20">
                         <div class="recm-item-thumb">
                           <a href="product-details.hrtml">
@@ -1876,13 +1714,13 @@
                           <span class="recm-price">$80.00</span>
                         </div>
                       </div> -->
-                      <!-- end single slide item -->
-                    <!-- </div> -->
-                    <!-- end single column-->
-                  <!-- </div>
+            <!-- end single slide item -->
+            <!-- </div> -->
+            <!-- end single column-->
+            <!-- </div>
                 </div>
               </div> -->
-              <!-- end footer single widget -->
+            <!-- end footer single widget -->
             <!-- </div> -->
             <!-- end footer single widget column -->
             <div class="col-lg-3 col-md-6">
@@ -1894,82 +1732,55 @@
                   <div class="instagram-body">
                     <div class="instagram-single-thumb">
                       <a href="#">
-                        <img
-                          src="assets/img/instagram/1.png"
-                          alt=""
-                        />
+                        <img src="assets/img/instagram/1.png" alt="" />
                       </a>
                     </div>
                     <!-- end single instagram -->
                     <div class="instagram-single-thumb">
                       <a href="#">
-                        <img
-                          src="assets/img/instagram/2.png"
-                          alt=""
-                        />
+                        <img src="assets/img/instagram/2.png" alt="" />
                       </a>
                     </div>
                     <!-- end single instagram -->
                     <div class="instagram-single-thumb">
                       <a href="#">
-                        <img
-                          src="assets/img/instagram/3.png"
-                          alt=""
-                        />
+                        <img src="assets/img/instagram/3.png" alt="" />
                       </a>
                     </div>
                     <!-- end single instagram -->
                     <div class="instagram-single-thumb">
                       <a href="#">
-                        <img
-                          src="assets/img/instagram/4.png"
-                          alt=""
-                        />
+                        <img src="assets/img/instagram/4.png" alt="" />
                       </a>
                     </div>
                     <!-- end single instagram -->
                     <div class="instagram-single-thumb">
                       <a href="#">
-                        <img
-                          src="assets/img/instagram/5.png"
-                          alt=""
-                        />
+                        <img src="assets/img/instagram/5.png" alt="" />
                       </a>
                     </div>
                     <!-- end single instagram -->
                     <div class="instagram-single-thumb">
                       <a href="#">
-                        <img
-                          src="assets/img/instagram/6.png"
-                          alt=""
-                        />
+                        <img src="assets/img/instagram/6.png" alt="" />
                       </a>
                     </div>
                     <!-- end single instagram -->
                     <div class="instagram-single-thumb">
                       <a href="#">
-                        <img
-                          src="assets/img/instagram/7.png"
-                          alt=""
-                        />
+                        <img src="assets/img/instagram/7.png" alt="" />
                       </a>
                     </div>
                     <!-- end single instagram -->
                     <div class="instagram-single-thumb">
                       <a href="#">
-                        <img
-                          src="assets/img/instagram/8.png"
-                          alt=""
-                        />
+                        <img src="assets/img/instagram/8.png" alt="" />
                       </a>
                     </div>
                     <!-- end single instagram -->
                     <div class="instagram-single-thumb">
                       <a href="#">
-                        <img
-                          src="assets/img/instagram/9.png"
-                          alt=""
-                        />
+                        <img src="assets/img/instagram/9.png" alt="" />
                       </a>
                     </div>
                     <!-- end single instagram -->
@@ -1988,16 +1799,18 @@
           <div class="row">
             <div class="col-lg-6 col-md-6 col-sm-6">
               <div class="copyright-text">
-                <p>
-                  &copy; 2025 <b class="text-white">Prasan Innovative</b> 
-                </p>
+                <p>&copy; 2025 <b class="text-white">Prasan Innovative</b></p>
               </div>
             </div>
             <div class="col-lg-6 col-md-6 col-sm-6">
               <div class="footer-social-link text-center text-sm-end">
                 <ul>
                   <li>
-                    <a href="https://wa.me/919655226662?text=Hello I am interested in your product" target="_blank"><i class="fa fa-whatsapp"></i></a>
+                    <a
+                      href="https://wa.me/919655226662?text=Hello I am interested in your product"
+                      target="_blank"
+                      ><i class="fa fa-whatsapp"></i
+                    ></a>
                   </li>
                   <!-- <li>
                     <a href="#"><i class="fa fa-facebook"></i></a>
@@ -2012,7 +1825,9 @@
                     <a href="mailto:hello@prasaninnovative.com"><i class="fa fa-envelope-open-o"></i></a>
                   </li>
                   <li>
-                  <a href="https://www.instagram.com/prasan_innovative" target="_blank"><i class="fa fa-instagram"></i></a>
+                    <a href="https://www.instagram.com/prasan_innovative" target="_blank"
+                      ><i class="fa fa-instagram"></i
+                    ></a>
                   </li>
                 </ul>
               </div>
@@ -2029,9 +1844,7 @@
       <div class="modal-dialog modal-lg modal-dialog-centered">
         <div class="modal-content">
           <div class="modal-header">
-            <button type="button" class="close" data-bs-dismiss="modal">
-              &times;
-            </button>
+            <button type="button" class="close" data-bs-dismiss="modal">&times;</button>
           </div>
           <div class="modal-body">
             <div class="row">
@@ -2095,13 +1908,11 @@
                     <span class="old-price"><del>£60.00</del></span>
                   </div>
                   <p class="mt-20 mb-20">
-                    other board in the K2 line-up pops harder or slashes heavier
-                    while offering the perfect balance of power and finesse.o
+                    other board in the K2 line-up pops harder or slashes heavier while offering the perfect
+                    balance of power and finesse.o
                   </p>
                   <div class="action_link mb-20">
-                    <a href="#" class="add_btn"
-                      ><i class="pe-7s-cart"></i> add to cart</a
-                    >
+                    <a href="#" class="add_btn"><i class="pe-7s-cart"></i> add to cart</a>
                   </div>
                   <div class="quantity mb-20">
                     <h5>Quantity:</h5>
@@ -2113,15 +1924,9 @@
                   </div>
                   <div class="share-icon mb-20">
                     <h5>Share:</h5>
-                    <a class="bg-facebook" href="#"
-                      ><i class="fa fa-facebook"></i>share</a
-                    >
-                    <a class="bg-twitter" href="#"
-                      ><i class="fa fa-twitter"></i>tweet</a
-                    >
-                    <a class="bg-google" href="#"
-                      ><i class="fa fa-google-plus"></i>google +</a
-                    >
+                    <a class="bg-facebook" href="#"><i class="fa fa-facebook"></i>share</a>
+                    <a class="bg-twitter" href="#"><i class="fa fa-twitter"></i>tweet</a>
+                    <a class="bg-google" href="#"><i class="fa fa-google-plus"></i>google +</a>
                   </div>
                 </div>
               </div>
@@ -2151,5 +1956,6 @@
     <script src="assets/js/ajax-mail.js"></script>
     <!--=== Active Js ===-->
     <script src="assets/js/active.js"></script>
+    <script src="assets/js/navbar-custom.js"></script>
   </body>
 </html>
