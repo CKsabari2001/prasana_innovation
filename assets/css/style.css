@@ -7210,3 +7210,128 @@ $font-01: "Oxygen", sans-serif;
     }
   }
 }
+
+/*===============================
+Policy & FAQ Pages Styling
+================================*/
+
+/* Policy and FAQ sections */
+.return-refund-policy-section,
+.shipping-policy-section,
+.terms-of-service-section,
+.privacy-policy-section,
+.faq-section {
+  padding: 60px 0;
+  background-color: #ffffff;
+}
+
+/* Main heading styling */
+.return-refund-policy-section h2,
+.shipping-policy-section h2,
+.terms-of-service-section h2,
+.privacy-policy-section h2,
+.faq-section h2 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: #252525;
+}
+
+/* Content section styling */
+.content-section,
+.faq-content,
+.terms-content {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Paragraph styling */
+.content-section p,
+.faq-content p,
+.terms-content p {
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 20px;
+  color: #252525;
+  text-align: left;
+}
+
+/* Heading 4 styling with proper spacing */
+.content-section h4,
+.faq-content h4,
+.terms-content h4 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-top: 30px;
+  margin-bottom: 15px;
+  color: #252525;
+}
+
+/* Heading 5 styling */
+.content-section h5,
+.faq-content h5,
+.terms-content h5 {
+  font-size: 15px;
+  font-weight: 600;
+  margin-top: 20px;
+  margin-bottom: 12px;
+  color: #252525;
+}
+
+/* List styling */
+.content-section ul,
+.faq-content ul,
+.terms-content ul {
+  margin-bottom: 20px;
+  padding-left: 25px;
+  text-align: left;
+}
+
+.content-section ul li,
+.faq-content ul li,
+.terms-content ul li {
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 12px;
+  color: #252525;
+}
+
+/* Strong text styling */
+.content-section strong,
+.faq-content strong,
+.terms-content strong {
+  font-weight: 600;
+  color: #252525;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .return-refund-policy-section h2,
+  .shipping-policy-section h2,
+  .terms-of-service-section h2,
+  .privacy-policy-section h2,
+  .faq-section h2 {
+    font-size: 26px;
+    margin-bottom: 25px;
+  }
+
+  .content-section h4,
+  .faq-content h4,
+  .terms-content h4 {
+    font-size: 16px;
+    margin-top: 25px;
+    margin-bottom: 12px;
+  }
+
+  .content-section p,
+  .faq-content p,
+  .terms-content p {
+    font-size: 13px;
+  }
+
+  .content-section ul li,
+  .faq-content ul li,
+  .terms-content ul li {
+    font-size: 13px;
+  }
+}
